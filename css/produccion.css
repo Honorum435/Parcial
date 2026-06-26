@@ -1,6 +1,3 @@
-/* produccion.css — estilos específicos de la página de producción */
-
-/* Datos de producción en dos columnas */
 #produccion {
     display: grid;
     grid-template-columns: 1fr;

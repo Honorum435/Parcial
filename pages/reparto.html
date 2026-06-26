@@ -5,18 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reparto - Kimetsu no Yaiba: El Castillo Infinito</title>
     <link rel="icon" type="image/webp" href="../img/Kimetsu-no-yaiba.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/reparto.css">
 </head>
 <body>
     <header>
+        <a class="marca" href="../index.html">
+            <span class="marca-kanji">鬼滅の刃</span>
+            <span class="marca-sub">El Castillo Infinito</span>
+        </a>
         <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="sobre-la-pelicula.html">Sobre la Película</a></li>
+                <li><a href="characters.html">Personajes</a></li>
+                <li><a href="reparto.html" aria-current="page">Reparto</a></li>
+                <li><a href="produccion.html">Producción</a></li>
+                <li><a href="curiosidades.html">Curiosidades y Premios</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section id="reparto" class="card fade-in-up">
+        <section id="reparto" class="card fade-in-up" data-kanji="声">
             <h2>Reparto Principal</h2>
             <div class="lista-reparto">
                 <p class="boxed boxed--bordered">Tanjiro Kamado - Voz: Natsuki Hanae</p>
@@ -29,7 +44,7 @@
                 <p class="boxed boxed--bordered">Muzan Kibutsuji - Voz: Toshihiko Seki</p>
             </div>
         </section>
-        <section id="descripcion-reparto" class="card fade-in-up delay-1">
+        <section id="descripcion-reparto" class="card fade-in-up delay-1" data-kanji="人物">
             <h2>Descripción de los Personajes</h2>
             <p class="boxed">Tanjiro Kamado: Protagonista, cazador de demonios decidido y bondadoso.</p>
             <p class="boxed">Nezuko Kamado: Hermana de Tanjiro, convertida en demonio pero con sentimientos humanos.</p>
@@ -42,6 +57,7 @@
         </section>
     </main>
     <footer>
+        <span class="footer-kanji">鬼滅の刃</span>
         <p>&copy; 2026 Kimetsu no Yaiba - El Castillo Infinito. Todos los derechos reservados.</p>
     </footer>
 </body>

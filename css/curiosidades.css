@@ -1,6 +1,3 @@
-/* curiosidades */
-
-/* que cada dato se corra un poco al pasar el mouse */
 #curiosidades .boxed,
 #premios .boxed {
     transition: 0.3s;

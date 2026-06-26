@@ -1,5 +1,3 @@
-/* estilos del formulario de contacto */
-
 .form-contacto {
     display: flex;
     flex-direction: column;
@@ -39,7 +37,6 @@
     box-shadow: 0 0 0 2px rgba(70,192,150,0.25);
 }
 
-/* marco en rojo los campos mal completados */
 .form-contacto input:invalid:not(:placeholder-shown),
 .form-contacto textarea:invalid:not(:placeholder-shown) {
     border-color: #ff4d4d;

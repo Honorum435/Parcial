@@ -5,11 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto - Kimetsu no Yaiba</title>
     <link rel="icon" type="image/webp" href="../img/Kimetsu-no-yaiba.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/contacto.css">
 </head>
 <body>
     <header>
+        <a class="marca" href="../index.html">
+            <span class="marca-kanji">鬼滅の刃</span>
+            <span class="marca-sub">El Castillo Infinito</span>
+        </a>
         <nav>
             <ul>
                 <li><a href="../index.html">Inicio</a></li>
@@ -18,12 +26,12 @@
                 <li><a href="reparto.html">Reparto</a></li>
                 <li><a href="produccion.html">Producción</a></li>
                 <li><a href="curiosidades.html">Curiosidades y Premios</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section id="formulario" class="card fade-in-up">
+        <section id="formulario" class="card fade-in-up" data-kanji="連絡">
             <h2>Contactanos</h2>
             <p>¿Tenés una consulta o comentario? Completá el formulario y te responderemos.</p>
             <form class="form-contacto" action="confirmacion.html" method="get">
@@ -50,7 +58,7 @@
                 <button type="submit" class="btn btn--solid">Enviar mensaje</button>
             </form>
         </section>
-        <section id="redes" class="card fade-in-up delay-1">
+        <section id="redes" class="card fade-in-up delay-1" data-kanji="絆">
             <h2>Redes Sociales Oficiales</h2>
             <div class="redes-lista">
                 <a class="btn" href="https://x.com/demonslayerusa" target="_blank" rel="noopener">Twitter/X</a>
@@ -61,6 +69,7 @@
         </section>
     </main>
     <footer>
+        <span class="footer-kanji">鬼滅の刃</span>
         <p>&copy; 2026 Kimetsu no Yaiba - El Castillo Infinito. Todos los derechos reservados.</p>
     </footer>
 </body>

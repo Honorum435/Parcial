@@ -5,18 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Curiosidades y Premios - Kimetsu no Yaiba</title>
     <link rel="icon" type="image/webp" href="../img/Kimetsu-no-yaiba.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/curiosidades.css">
 </head>
 <body>
     <header>
+        <a class="marca" href="../index.html">
+            <span class="marca-kanji">鬼滅の刃</span>
+            <span class="marca-sub">El Castillo Infinito</span>
+        </a>
         <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="sobre-la-pelicula.html">Sobre la Película</a></li>
+                <li><a href="characters.html">Personajes</a></li>
+                <li><a href="reparto.html">Reparto</a></li>
+                <li><a href="produccion.html">Producción</a></li>
+                <li><a href="curiosidades.html" aria-current="page">Curiosidades y Premios</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section id="curiosidades" class="card fade-in-up">
+        <section id="curiosidades" class="card fade-in-up" data-kanji="雑学">
             <h2>Curiosidades</h2>
             <p class="boxed">La película anterior, Mugen Train, fue la más taquillera de la historia de Japón.</p>
             <p class="boxed">El estudio Ufotable es reconocido mundialmente por la calidad de su animación.</p>
@@ -24,13 +39,36 @@
             <p class="boxed">El diseño de Tanjiro se inspiró en Himura Kenshin, protagonista de Rurouni Kenshin.</p>
             <p class="boxed">El arco del Castillo Infinito es uno de los más esperados por los fanáticos.</p>
         </section>
-        <section id="premios" class="card fade-in-up delay-1">
+        <section id="premios" class="card fade-in-up delay-1" data-kanji="賞">
             <h2>Premios y Nominaciones</h2>
             <p class="boxed">Crunchyroll Anime Awards: Mejor Animación, Mejor Película, Mejor Banda Sonora.</p>
             <p class="boxed">Premios en Japón y a nivel internacional por animación y popularidad.</p>
         </section>
+        <section id="sabias-que" class="card fade-in-up delay-2" data-kanji="問">
+            <h2>¿Sabías que...?</h2>
+            <p>Tocá cada pregunta para descubrir el dato.</p>
+            <div class="acordeon">
+                <details>
+                    <summary>¿Qué significa “Kimetsu no Yaiba”?</summary>
+                    <p>Se traduce como “La espada que destruye demonios” (鬼滅の刃). Es el título original del manga creado por Koyoharu Gotōge.</p>
+                </details>
+                <details>
+                    <summary>¿Cuántos arcos tiene la historia?</summary>
+                    <p>El manga se divide en varios arcos; el Castillo Infinito es el penúltimo y el más extenso en cuanto a batallas simultáneas entre los Pilares y las Lunas Superiores.</p>
+                </details>
+                <details>
+                    <summary>¿Qué es una “Respiración”?</summary>
+                    <p>Son técnicas de combate que potencian el cuerpo del cazador. Cada estilo (Agua, Llama, Trueno, Viento, Insecto…) deriva de la Respiración del Sol, la primera de todas.</p>
+                </details>
+                <details>
+                    <summary>¿Por qué Nezuko no ataca a los humanos?</summary>
+                    <p>A diferencia del resto de los demonios, Nezuko reemplazó la necesidad de comer humanos por el sueño, lo que le permite conservar su lado humano y proteger a su hermano.</p>
+                </details>
+            </div>
+        </section>
     </main>
     <footer>
+        <span class="footer-kanji">鬼滅の刃</span>
         <p>&copy; 2026 Kimetsu no Yaiba - El Castillo Infinito. Todos los derechos reservados.</p>
     </footer>
 </body>
