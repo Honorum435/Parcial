@@ -25,7 +25,12 @@
     box-sizing: border-box;
 }
 
+html {
+    overflow-x: hidden;
+}
+
 body {
+    overflow-x: hidden;
     font-family: var(--texto-fuente);
 
     background-image: linear-gradient(rgba(10,16,13,0.86), rgba(10,16,13,0.94)), url('../img/Kimetsu.jpeg');
@@ -163,9 +168,13 @@ nav ul {
 }
 
 nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     color: var(--claro);
     text-decoration: none;
     padding: 8px 18px;
+    min-height: 44px;
     border: 1px solid var(--verde);
     border-radius: 2px;
     font-size: 0.9rem;
@@ -184,6 +193,13 @@ nav a[aria-current="page"] {
     background-color: var(--verde-oscuro);
     border-color: var(--verde-claro);
     color: var(--verde-claro);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--verde-claro);
+    outline-offset: 3px;
 }
 
 main {
@@ -240,6 +256,7 @@ section[data-kanji]::before {
 .card {
     position: relative;
     z-index: 1;
+    min-width: 0;
     background-color: var(--superficie);
     border: 1px solid var(--borde);
     border-radius: 4px;
@@ -353,11 +370,14 @@ main > section > h2::after {
 }
 
 .btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     color: var(--claro);
     background-color: transparent;
     text-decoration: none;
     padding: 12px 28px;
+    min-height: 44px;
     border: 1px solid var(--verde);
     border-radius: 2px;
     font-family: var(--texto-fuente);
@@ -393,6 +413,10 @@ section img {
     height: auto;
     border-radius: 4px;
     margin: 16px auto;
+}
+
+img, video, iframe, audio, svg, table {
+    max-width: 100%;
 }
 
 .video {
@@ -522,6 +546,24 @@ footer::before {
     margin-bottom: 8px;
 }
 
+/* Punto de quiebre único del sitio: 640px separa el layout de escritorio (columnas) del de móvil (una sola columna). */
+.dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.dos-columnas > * {
+    min-width: 0;
+}
+
+@media (min-width: 641px) {
+    .dos-columnas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+}
+
 .fade-in,
 .fade-in-up {
     transform: none;
@@ -542,11 +584,31 @@ footer::before {
     .fade-in, .fade-in-up { transition: none; }
 }
 
-@media (max-width: 600px) {
-    header { padding: 18px 20px 22px; }
+@media (max-width: 640px) {
+    header { padding: 18px 16px 22px; }
     header h1 { font-size: 1.6rem; letter-spacing: 1px; }
+    header h1::before { width: 110px; height: 110px; }
     .marca .marca-kanji { font-size: 1.4rem; letter-spacing: 6px; }
+    .marca .marca-sub { font-size: 0.7rem; letter-spacing: 2px; }
+    nav ul { gap: 8px; }
     nav a { padding: 6px 12px; font-size: 0.8rem; }
-    .card { padding: 22px 20px; }
-    section[data-kanji]::before { font-size: 7rem; }
+    main { padding: 0 14px; gap: 20px; }
+    main > h1 { font-size: 1.6rem; padding: 16px 10px 20px; }
+    .card { padding: 20px 16px; }
+    section[data-kanji]::before { font-size: 6rem; }
+    .card h2,
+    .bloque h2,
+    main > section > h2 { font-size: 1.25rem; }
+    .btn { padding: 10px 20px; font-size: 0.9rem; }
+
+    /* Contenido secundario que se oculta en móvil para aligerar la lectura, sin quitarlo de pantallas grandes. */
+    .oculto-movil { display: none; }
+}
+
+p,
+h1,
+h2,
+h3,
+nav a {
+    overflow-wrap: anywhere;
 }

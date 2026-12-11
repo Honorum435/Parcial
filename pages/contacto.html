@@ -31,42 +31,45 @@
         </nav>
     </header>
     <main>
-        <section id="formulario" class="card fade-in-up" data-kanji="連絡">
-            <h2>Contactanos</h2>
-            <p>¿Tenés una consulta o comentario? Completá el formulario y te responderemos.</p>
-            <form class="form-contacto" action="confirmacion.html" method="get">
-                <div class="form-grupo">
-                    <label for="nombre">Nombre</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre"
-                           required minlength="2" maxlength="40" autocomplete="given-name">
+        <div class="dos-columnas">
+            <section id="formulario" class="card fade-in-up" data-kanji="連絡">
+                <h2>Contactanos</h2>
+                <p>¿Tenés una consulta o comentario? Completá el formulario y te responderemos.</p>
+                <form class="form-contacto" action="confirmacion.html" method="get">
+                    <div class="form-grupo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre"
+                               required minlength="2" maxlength="40" autocomplete="given-name">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="apellido">Apellido</label>
+                        <input type="text" id="apellido" name="apellido" placeholder="Tu apellido"
+                               required minlength="2" maxlength="40" autocomplete="family-name">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com"
+                               required autocomplete="email">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje..."
+                                  required minlength="10" maxlength="500"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--solid">Enviar mensaje</button>
+                </form>
+            </section>
+            <section id="redes" class="card fade-in-up delay-1" data-kanji="絆">
+                <h2>Redes Sociales Oficiales</h2>
+                <p>Seguinos para no perderte novedades, adelantos y contenido detrás de escena.</p>
+                <div class="redes-lista">
+                    <a class="btn" href="https://x.com/demonslayerusa" target="_blank" rel="noopener">Twitter/X</a>
+                    <a class="btn" href="https://www.facebook.com/DemonSlayer.anime/" target="_blank" rel="noopener">Facebook</a>
+                    <a class="btn" href="https://www.instagram.com/demonslayerusa/" target="_blank" rel="noopener">Instagram</a>
+                    <a class="btn" href="https://demonslayer-anime.com/" target="_blank" rel="noopener">Sitio Oficial</a>
                 </div>
-                <div class="form-grupo">
-                    <label for="apellido">Apellido</label>
-                    <input type="text" id="apellido" name="apellido" placeholder="Tu apellido"
-                           required minlength="2" maxlength="40" autocomplete="family-name">
-                </div>
-                <div class="form-grupo">
-                    <label for="email">Correo electrónico</label>
-                    <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com"
-                           required autocomplete="email">
-                </div>
-                <div class="form-grupo">
-                    <label for="mensaje">Mensaje</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje..."
-                              required minlength="10" maxlength="500"></textarea>
-                </div>
-                <button type="submit" class="btn btn--solid">Enviar mensaje</button>
-            </form>
-        </section>
-        <section id="redes" class="card fade-in-up delay-1" data-kanji="絆">
-            <h2>Redes Sociales Oficiales</h2>
-            <div class="redes-lista">
-                <a class="btn" href="https://x.com/demonslayerusa" target="_blank" rel="noopener">Twitter/X</a>
-                <a class="btn" href="https://www.facebook.com/DemonSlayer.anime/" target="_blank" rel="noopener">Facebook</a>
-                <a class="btn" href="https://www.instagram.com/demonslayerusa/" target="_blank" rel="noopener">Instagram</a>
-                <a class="btn" href="https://demonslayer-anime.com/" target="_blank" rel="noopener">Sitio Oficial</a>
-            </div>
-        </section>
+            </section>
+        </div>
     </main>
     <footer>
         <span class="footer-kanji">鬼滅の刃</span>

@@ -9,3 +9,10 @@
     gap: 14px;
     margin-top: 24px;
 }
+
+@media (max-width: 640px) {
+    .acciones .btn {
+        flex: 1 1 100%;
+        max-width: 320px;
+    }
+}

@@ -1,5 +1,22 @@
 .lista-reparto {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
     gap: 10px;
+}
+
+#descripcion-reparto {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4px;
+}
+
+#descripcion-reparto h2 {
+    grid-column: 1 / -1;
+}
+
+@media (min-width: 641px) {
+    #descripcion-reparto {
+        grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+        gap: 6px 20px;
+    }
 }

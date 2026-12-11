@@ -9,9 +9,11 @@
     margin: 0;
     text-align: center;
     flex: 1 1 280px;
+    min-width: 0;
 }
 
 #hero img {
+    width: 100%;
     max-width: 320px;
     margin: 0 auto;
 }
@@ -25,6 +27,7 @@
 
 #hero .hero-texto {
     flex: 1 1 320px;
+    min-width: 0;
 }
 
 #hero .hero-texto .btn {
@@ -48,14 +51,14 @@
 
 .ficha {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
     gap: 12px;
     margin-top: 8px;
 }
 
 .enlaces-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
     gap: 16px;
     margin-top: 8px;
 }
